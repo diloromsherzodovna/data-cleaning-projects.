@@ -43,4 +43,4 @@
 pip install -r requirements.txt
 
 # Notebookni ishga tushirish
-jupyter notebook notebooks/01_data_cleaning.ipynb
+jupyter notebook notebooks/02_data_cleaning.ipynb
