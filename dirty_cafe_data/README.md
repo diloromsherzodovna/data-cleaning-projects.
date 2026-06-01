@@ -2,7 +2,7 @@
 
 **Maqsad**: `dirty_cafe_sales.csv` faylidagi iflos maʼlumotlarni tahlil qilish va tozalash.
 
-**Manba**: (qayerdan olingan bo‘lsa)
+**Manba**: (https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training)
 
 **Hajmi**: 10000 qator, 8 ustun.
 
@@ -43,4 +43,4 @@
 pip install -r requirements.txt
 
 # Notebookni ishga tushirish
-jupyter notebook notebooks/01_data_cleaning.ipynb
+jupyter notebook notebooks/02_data_cleaning.ipynb
