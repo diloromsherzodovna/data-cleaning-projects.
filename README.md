@@ -4,16 +4,16 @@ Ushbu repozitoriyada 3 xil “iflos” (messy) dataset ustida bajarilgan tozalas
 
 ## Loyihalar
 
-1. **Student Marks** – bir nechta CSV fayllarni birlashtirish, ism/jins/sinf/ballarni tozalash.
-2. **Customer Messy Data** – mijozlar ma’lumotlarini tozalash (telefon, email, manzil).
-3. **Cafe Sales** – savdo ma’lumotlarini tozalash (sana, mahsulot, daromad).
+1. **Customer Messy Data** – mijozlar ma’lumotlarini tozalash (telefon, email, manzil).
+2. **Cafe Sales** – savdo ma’lumotlarini tozalash (sana, mahsulot, daromad).
+3. **Student Marks** – bir nechta CSV fayllarni birlashtirish, ism/jins/sinf/ballarni tozalash.
 
 ## Papka tuzilishi
 
-- `student_marks/` – birinchi loyiha
-- `customer_messy_data/` – ikkinchi loyiha
-- `cafe_sales/` – uchinchi loyiha
-
+- `customer_messy_data/` – birinchi loyiha
+- `dirt_cafe` – ikkinchi loyiha
+- `ztudent_marks/` – uchinchi loyiha
+  
 Har bir papka ichida:
 - `data/` – asl CSV fayllar
 - `*_cleaning.ipynb` – Jupyter notebook (tozalash bosqichlari)
